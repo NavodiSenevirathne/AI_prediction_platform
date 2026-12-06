@@ -1,7 +1,7 @@
 {
   "model_name": "churn-classifier",
-  "version": 2,
-  "trained_at": "2026-10-13T04:39:10+00:00",
+  "version": 3,
+  "trained_at": "2026-12-06T08:02:47+00:00",
   "algorithm": "HistGradientBoostingClassifier",
   "features": [
     "age",
@@ -24,19 +24,19 @@
     "random_state": 42
   },
   "metrics": {
-    "roc_auc": 0.8669,
-    "f1": 0.878,
-    "precision": 0.8543,
-    "recall": 0.9031,
-    "accuracy": 0.8187,
-    "log_loss": 0.3972,
-    "positive_rate": 0.7225
+    "roc_auc": 0.836,
+    "f1": 0.9109,
+    "precision": 0.8798,
+    "recall": 0.9444,
+    "accuracy": 0.8492,
+    "log_loss": 0.3623,
+    "positive_rate": 0.8167
   },
-  "mlflow_run_id": "837cbb2cec0041398f2775f7b37d591b",
+  "mlflow_run_id": "be4a1a3ef7d645879f4da377bb32f803",
   "training_rows": 7100,
-  "data_source": "synthetic(drift=0.8)",
-  "promotion_reason": "data drift; AUC 0.8538 -> 0.8669",
-  "previous_version": 1,
+  "data_source": "synthetic(drift=1.0)",
+  "promotion_reason": "AUC dropped by 0.039; AUC 0.8279 -> 0.836",
+  "previous_version": 2,
   "history": [
     {
       "version": 1,
@@ -53,6 +53,14 @@
       "f1": 0.878,
       "reason": "data drift; AUC 0.8538 -> 0.8669",
       "mlflow_run_id": "837cbb2cec0041398f2775f7b37d591b"
+    },
+    {
+      "version": 3,
+      "trained_at": "2026-12-06T08:02:47+00:00",
+      "roc_auc": 0.836,
+      "f1": 0.9109,
+      "reason": "AUC dropped by 0.039; AUC 0.8279 -> 0.836",
+      "mlflow_run_id": "be4a1a3ef7d645879f4da377bb32f803"
     }
   ]
 }
